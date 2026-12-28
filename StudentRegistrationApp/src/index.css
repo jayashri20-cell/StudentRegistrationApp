@@ -1,0 +1,118 @@
+
+/* =================================
+   GLOBAL RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7f5fc;
+  color: #30204d;
+  overflow-x: hidden;
+}
+
+/* =================================
+   ROOT
+================================= */
+
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: block;
+  text-align: left;
+  border: none;
+}
+
+/* =================================
+   HEADINGS
+================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: inherit;
+  letter-spacing: normal;
+}
+
+h1 {
+  font-size: inherit;
+  font-weight: 700;
+  margin: 0;
+}
+
+h2 {
+  font-size: inherit;
+  font-weight: 600;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+/* =================================
+   FORM ELEMENTS
+================================= */
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =================================
+   LINKS
+================================= */
+
+a {
+  text-decoration: none;
+}
+
+/* =================================
+   IMAGES
+================================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
